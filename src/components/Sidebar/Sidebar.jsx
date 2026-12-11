@@ -2,7 +2,7 @@ import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
     LayoutDashboard, ClipboardList, ChartNoAxesCombined, CalendarDays,
     LogOut, ChevronLeft, ChevronRight, X, Settings, ClipboardCheck, Eye, Plus, TrendingUp,
-    User, GraduationCap, BookOpen, BarChart3, Folder, FileText, Target, Utensils
+    User, GraduationCap, BookOpen, BarChart3, Folder, FileText, Target, Utensils, BedDouble
 } from 'lucide-react';
 import { useEffect, useMemo, useState, useRef } from 'react';
 import Logo from '../Logo/Logo';
@@ -22,6 +22,7 @@ const liderLinks = [
     { to: '/aprovacoes', label: 'Aprovações', icon: Eye },
     { to: '/reunioes', label: 'Reuniões', icon: CalendarDays },
     { to: '/auditorias/visualizar', label: 'Auditorias', icon: ClipboardCheck },
+    { to: 'https://sarahbomfimm.github.io/inspeGov/', label: 'Auditorias de UHs', icon: BedDouble, external: true },
     { to: '/treinamentos', label: 'Treinamentos', icon: GraduationCap },
     { to: '/pops', label: 'POPs', icon: BookOpen },
     { to: 'https://fichas-tecnicas-gamma.vercel.app/', label: 'Fichas Técnicas A&B', icon: Utensils, external: true },
@@ -38,6 +39,7 @@ const diretoraLinks = [
     { to: '/aprovacoes', label: 'Aprovações', icon: Eye },
     { to: '/reunioes', label: 'Reuniões', icon: CalendarDays },
     { to: '/auditorias/visualizar', label: 'Auditorias', icon: ClipboardCheck },
+    { to: 'https://sarahbomfimm.github.io/inspeGov/', label: 'Auditorias de UHs', icon: BedDouble, external: true },
     { to: '/treinamentos', label: 'Treinamentos', icon: GraduationCap },
     { to: '/pops', label: 'POPs', icon: BookOpen },
     { to: 'https://fichas-tecnicas-gamma.vercel.app/', label: 'Fichas Técnicas A&B', icon: Utensils, external: true },
@@ -54,6 +56,7 @@ const adminLinks = [
     { to: '/aprovacoes', label: 'Aprovações', icon: Eye },
     { to: '/reunioes', label: 'Reuniões', icon: CalendarDays },
     { to: '/auditorias/visualizar', label: 'Auditorias', icon: ClipboardCheck },
+    { to: 'https://sarahbomfimm.github.io/inspeGov/', label: 'Auditorias de UHs', icon: BedDouble, external: true },
     { to: '/treinamentos', label: 'Treinamentos', icon: GraduationCap },
     { to: '/pops', label: 'POPs', icon: BookOpen },
     { to: 'https://fichas-tecnicas-gamma.vercel.app/', label: 'Fichas Técnicas A&B', icon: Utensils, external: true },
